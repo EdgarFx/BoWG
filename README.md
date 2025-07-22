@@ -2,18 +2,15 @@
 
 BoWG is an open-source C++ library for loop closure detection and place recognition, serving as the official implementation of our IROS 2025 paper "Bag-of-Word-Groups (BoWG): A Robust and Efficient Loop Closure Detection Method Under Perceptual Aliasing". For a practical demonstration of integrating BoWG into SLAM systems, we provide another repository [BoWG_VINS_Loop](https://github.com/EdgarFx/BoWG_VINS_Loop), which showcases the implementation of BoWG in [VINS-Fusion](https://github.com/HKUST-Aerial-Robotics/VINS-Fusion).
 
-**Core Features**
-- Visual loop closure detection method *robust* against *perceptual aliasing*
-- *High computational efficiency* and *excellent scalability* comparable to bag-of-binary-words (DBoW series), making it ideal for large-scale and long-term applications
-- *Word Groups* exploiting the spatial co-occurrence and local structure of detected features, enriching image distinguishability
-- Hierarchical word vocabulary tree (offline trained) combined with dynamically established word group table, delivering context-specific representation
-- *Word* and *Word Group* inverse index tables for efficient database querying and similarity scoring
-- Direct index table for efficient feature matching and geometrical verification
-- Advanced temporal consistency and feature distribution analysis integrated into similarity score computation
+**Core Features (Robust, Accurate, and Efficient)**
+- Visual loop closure detection method robust against **perceptual aliasing** (such as narrow pipes characterized by feature scarcity and repetitiveness)
+- Hierarchical word vocabulary tree (offline trained) combined with dynamically established word group table, delivering **context-specific representation**
+- **High computational efficiency** and **excellent scalability** comparable to bag-of-binary-words (DBoW series), making it ideal for large-scale and long-term applications
+- Four aspects for computing similarity: **Word**, **Word Group**, **Feature Distribution**, and **Temporal Consistency**
+- Dedicated **post-verification** modules (temporal and geometrical)
 - Supports various types of scoring: L1-norm, L2-norm, Chi-Square, KL-divergence, Bhattacharyya coefficient, Dot Product
-- Dedicated temporal and geometrical post-verification modules
-- Vocabulary training tools for custom applications
-- Ready-to-use demo programs for quick testing with image sequences
+- Vocabulary training tools for **custom applications**
+- **Ready-to-use demo** programs for quick testing with image sequences
 
 <p align="center">
   <img src="support_files/images/nc_demo.gif" alt="Method" width="90%"/>
